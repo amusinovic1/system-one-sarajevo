@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="System One, servis laptopa, računara i printera u Hrasnom. Pripremite upit i pogledajte upute do servisnog centra.">
+  <meta name="theme-color" content="#142522">
+  <title>System One · Servis računara Sarajevo</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#sadrzaj">Preskoči na sadržaj</a>
+  <header class="header"><div class="shell header-inner">
+    <a class="brand" href="#sadrzaj" aria-label="System One, početna">system<span>one</span></a>
+    <nav aria-label="Glavna navigacija"><a href="#usluge">Usluge</a><a href="#upit">Servisni upit</a><a href="#lokacija">Lokacija</a></nav>
+    <a class="button header-call" href="tel:+38733652781">033 652 781</a>
+  </div></header>
+  <main id="sadrzaj">
+    <section class="hero" aria-labelledby="title"><div class="shell hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">IT servis · Hrasno, Sarajevo</p>
+        <h1 id="title">Uređaj treba <em>servis?</em></h1>
+        <p>Popravka laptopa, računara i printera. Opišite kvar, provjerite dostupnost dijela ili dogovorite pregled u servisnom centru.</p>
+        <div class="actions"><a class="button lime" href="#upit">Pripremi servisni upit</a><a class="button light-outline" href="#lokacija">Kako do nas</a></div>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/hero.webp" srcset="assets/hero-mobile.webp 600w, assets/hero.webp 1170w" sizes="(max-width: 740px) 92vw, 48vw" width="1170" height="778" fetchpriority="high" alt="Tehničar ispituje komponente računara na radnom stolu">
+      </figure>
+    </div></section>
+    <div class="contact-strip"><div class="shell contact-grid">
+      <a href="#lokacija"><strong>Azize Šaćirbegović 80c</strong><span>Hrasno, Sarajevo</span></a>
+      <div><strong>Pon–pet, 08:00–17:00</strong><span>Radno vrijeme</span></div>
+      <a href="tel:+38733652781"><strong>033 652 781</strong><span>Pozovi servisni centar</span></a>
+    </div></div>
+
+    <section class="shell section" id="usluge" aria-labelledby="services-title">
+      <p class="eyebrow">Servis i nadogradnja</p><h2 id="services-title">Šta donosite na servis?</h2>
+      <div class="services">
+        <article><h3>Laptop</h3><p>Dijagnostika, ekran, šarke, hlađenje, baterija i zamjena dijelova.</p><a class="text-link" href="#upit" data-device="Laptop">Upit za laptop</a></article>
+        <article><h3>Desktop računar</h3><p>Dijagnostika, zamjena komponenti, sklapanje i nadogradnja računara.</p><a class="text-link" href="#upit" data-device="Desktop računar">Upit za računar</a></article>
+        <article><h3>Printer i štampač</h3><p>Provjera ispisa i mehanike, održavanje i upit za rezervne dijelove.</p><a class="text-link" href="#upit" data-device="Printer / štampač">Upit za printer</a></article>
+      </div>
+      <p class="business"><strong>Za firme</strong> <span>Servis opreme i održavanje mrežnih i serverskih sistema.</span> <a class="text-link" href="https://systemone.ba/poslovni-korisnici/">Poslovna podrška</a></p>
+    </section>
+
+    <section class="inquiry" id="upit" aria-labelledby="inquiry-title"><div class="shell inquiry-grid">
+      <div class="inquiry-copy"><p class="eyebrow">Upit za servis</p><h2 id="inquiry-title">Opišite šta se dešava.</h2><p>Izaberite uređaj i označite simptome koje primjećujete. Servis potvrđuje sljedeći korak, trošak i rok nakon pregleda.</p><a class="text-link" href="https://systemone.ba/upit-za-servis/">Službeni online obrazac</a><img src="assets/diagnostics.webp" width="840" height="559" loading="lazy" alt="Detalj pregleda komponenti kroz servisnu lupu"></div>
+      <div class="form-card" id="form-card" hidden>
+        <form id="service-form">
+          <h3>Podaci o uređaju</h3>
+          <div class="fields">
+            <label>Vrsta uređaja<select id="device" required><option value="">Odaberite uređaj</option><option>Laptop</option><option>Desktop računar</option><option>Printer / štampač</option><option>TV</option><option>Audio / video</option><option>Ostalo</option></select></label>
+            <label>Marka i model<input id="model" maxlength="90" placeholder="Npr. HP 15" required></label>
+            <label class="full">Serijski broj <span>(opcionalno)</span><input id="serial" maxlength="80" placeholder="Ako vam je pri ruci"></label>
+          </div>
+          <fieldset class="symptoms"><legend>Simptomi ili razlog upita</legend>
+            <div id="symptom-options">
+              <label><input type="checkbox" value="Ne uključuje se"> Ne uključuje se</label>
+              <label><input type="checkbox" value="Buka ili pregrijavanje"> Buka ili pregrijavanje</label>
+              <label><input type="checkbox" value="Problem s prikazom"> Problem s prikazom</label>
+              <label><input type="checkbox" value="Fizičko oštećenje" id="physical"> Fizičko oštećenje</label>
+              <label><input type="checkbox" value="Problem s ispisom"> Problem s ispisom</label>
+              <label><input type="checkbox" value="Rezervni dio ili nadogradnja"> Rezervni dio ili nadogradnja</label>
+            </div>
+          </fieldset>
+          <label class="note">Detalji kvara ili željenog dijela <span>(opcionalno)</span><textarea id="details" rows="3" maxlength="550" placeholder="Npr. lijeva šarka je pukla, a ventilator je bučan pri radu"></textarea></label>
+          <div id="photo-area" class="photo-area" hidden>
+            <label for="photo">Fotografija za pregled <span>(opcionalno)</span></label>
+            <p>Fotografija ostaje na uređaju. Nakon otvaranja nacrta dodajte je kao prilog u e-mail.</p>
+            <input id="photo" type="file" accept="image/*">
+            <img id="photo-preview" alt="Lokalni pregled odabrane fotografije" hidden>
+            <p id="photo-status" role="status"></p>
+          </div>
+          <p id="form-error" role="alert"></p>
+          <button class="button solid" type="submit">Pripremi e-mail</button>
+        </form>
+        <div id="draft" class="draft" hidden>
+          <h3 tabindex="-1">Nacrt servisnog upita</h3>
+          <pre id="draft-text"></pre>
+          <p id="attachment-note" hidden>Fotografiju priložite u e-mail aplikaciji.</p>
+          <div class="actions"><a id="draft-mail" class="button solid" href="mailto:info@systemone.ba">Otvori e-mail</a><button id="copy" class="button" type="button">Kopiraj tekst</button><button id="edit" class="text-link" type="button">Uredi</button></div>
+          <p id="copy-status" role="status"></p>
+        </div>
+      </div>
+    </div></section>
+
+    <section class="location" id="lokacija" aria-labelledby="location-title"><div class="shell location-grid">
+      <div><p class="eyebrow">Servisni centar</p><h2 id="location-title">Vidimo se u Hrasnom.</h2><address>Azize Šaćirbegović 80c, Sarajevo</address><p>Ponedjeljak–petak, 08:00–17:00</p></div>
+      <div class="location-actions"><div class="actions"><a class="button lime" href="https://maps.google.com/?cid=1526112512542465045">Otvori lokaciju</a><a class="button light-outline" href="tel:+38733652781">Pozovi servis</a></div><a class="text-link" href="mailto:info@systemone.ba">info@systemone.ba</a><details id="map"><summary>Prikaži mapu</summary><div id="map-canvas"></div></details></div>
+    </div></section>
+  </main>
+  <footer><div class="shell footer-inner"><p>Dizajn koncepta · Taktmera</p><a href="https://systemone.ba/">Službena stranica i izvor fotografija</a></div></footer>
+</body>
+</html>
